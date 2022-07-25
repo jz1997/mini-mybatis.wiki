@@ -6,15 +6,15 @@
 
 
 
-## Mybatis 执行流程概览
+## Mybatis执行流程概览
 
-### MyBatis 基本流程图
+### MyBatis基本流程图
 
 ![image-20220725143543943](./assets/images/image-20220725143543943.png)
 
 
 
-### MyBatis 简易使用代码示例
+### MyBatis简易使用代码示例
 
 [MyBatis 简易实例](https://github.com/jz1997/mybatis-example)
 
@@ -49,7 +49,7 @@ public class BlogMapperTests {
 
 
 
-## mini-mybatis 实现概览
+## mini-mybatis实现概览
 
 ![image-20220725142501149](./assets/images/image-20220725142501149.png)
 
