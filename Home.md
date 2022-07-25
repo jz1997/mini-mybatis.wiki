@@ -5,12 +5,11 @@
 本项目主要是从零实现一个简易的 MyBatis，为了更好地理解与学习 MyBatis。
 
 
-
 ## Mybatis执行流程概览
 
 ### MyBatis基本流程图
 
-![image-20220725143543943](./assets/images/image-20220725143543943.png)
+![image-20220725143543943](https://raw.githubusercontent.com/wiki/jz1997/mini-mybatis/assets/images/image-20220725143543943.png)
 
 
 
@@ -51,5 +50,5 @@ public class BlogMapperTests {
 
 ## mini-mybatis实现概览
 
-![image-20220725142501149](./assets/images/image-20220725142501149.png)
+![image-20220725142501149](https://raw.githubusercontent.com/wiki/jz1997/mini-mybatis/assets/images/image-20220725142501149.png)
 
