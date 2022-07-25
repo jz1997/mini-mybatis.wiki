@@ -10,7 +10,7 @@
 
 ### MyBatis 使用流程图
 
-<img src="./assets/images/image-20220725142147718.png" alt="image-20220725142147718" style="zoom: 67%;" />
+<img src="./assets/images/image-20220725142147718.png" alt="image-20220725142147718" style="zoom: 50%;" />
 
 
 
