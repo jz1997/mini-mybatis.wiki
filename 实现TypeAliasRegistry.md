@@ -8,7 +8,7 @@ TypeAliasRegistry 主要完成类别名的注册和管理功能，便于后期�
 
 **MyBatis 配置文件样例：**
 
-```java
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE configuration PUBLIC "-//mybatis.org//DTD Config 3.0//EN" "http://mybatis.org/dtd/mybatis-3-config.dtd">
 <configuration>
@@ -50,7 +50,7 @@ private TransactionFactory transactionManagerElement(XNode context) throws Excep
 
 ## 功能类图
 
-![img](/Users/jiangzheng/Development/Idea/Projects/mini-mybatis.wiki/assets/images/type-alias-registry-class-diagram.png)
+![img](https://raw.githubusercontent.com/wiki/jz1997/mini-mybatis/assets/images/type-alias-registry-class-diagram.png)
 
 1. **Alias**: 类的别名注解, 其中的 value 属性为自定义的别名
 2. **TypeAliasRegistry**：类型别名的注册中心, 负责对类型别名的注册与获取
