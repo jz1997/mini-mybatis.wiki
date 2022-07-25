@@ -1,6 +1,6 @@
 # 概述
 
-## 概述
+## 简介
 
 本项目主要是从零实现一个简易的 MyBatis，为了更好地理解与学习 MyBatis。
 
@@ -8,13 +8,13 @@
 
 ## Mybatis 执行流程概览
 
-### MyBatis 使用流程图
+### MyBatis 基本流程图
 
 ![image-20220725143543943](./assets/images/image-20220725143543943.png)
 
 
 
-### MyBatis 建议使用代码示例
+### MyBatis 简易使用代码示例
 
 [MyBatis 简易实例](https://github.com/jz1997/mybatis-example)
 
@@ -49,7 +49,7 @@ public class BlogMapperTests {
 
 
 
-## mini-mybatis 实现流程
+## mini-mybatis 实现概览
 
 ![image-20220725142501149](./assets/images/image-20220725142501149.png)
 
