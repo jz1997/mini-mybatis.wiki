@@ -8,3 +8,9 @@
 
   * [mini-mybatis 实现概览](https://github.com/jz1997/mini-mybatis/wiki/概述#mini-mybatis实现概览)
 
+## 实现 TypeAliasRegistry
+
+* [功能概述](https://github.com/jz1997/mini-mybatis/wiki/实现TypeAliasRegistry#功能概述)
+* [功能类图](https://github.com/jz1997/mini-mybatis/wiki/实现TypeAliasRegistry#功能类图)
+* [关键代码](https://github.com/jz1997/mini-mybatis/wiki/实现TypeAliasRegistry#关键代码)
+
