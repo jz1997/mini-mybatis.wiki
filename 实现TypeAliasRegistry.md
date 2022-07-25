@@ -61,20 +61,20 @@ private TransactionFactory transactionManagerElement(XNode context) throws Excep
 
 ```java
 /**
-  * 注册类型别名, 默认使用 class 的 simple name 全小写, 如果 class 使用 Alias 注解则使用 Alias 注解的 value 作为别名.
-  *
-  * @param clazz 被注册的类型
-  */
+ * 注册类型别名, 默认使用 class 的 simple name 全小写, 如果 class 使用 Alias 注解则使用 Alias 注解的 value 作为别名.
+ *
+ * @param clazz 被注册的类型
+ */
 public void registerAlias(Class<?> clazz) {
     if (clazz == null) {
-     		throw new TypeException("类型不能为空");
+     	throw new TypeException("类型不能为空");
     }
 
     String alias = clazz.getSimpleName();
     // 优先使用 Alias 注解中的别名
     Alias aliasAnno = clazz.getAnnotation(Alias.class);
     if (aliasAnno != null) {
-    		alias = aliasAnno.value();
+    	alias = aliasAnno.value();
     }
     registerAlias(alias, clazz);
 }
@@ -104,7 +104,7 @@ public void registerAlias(String alias, Class<?> clazz) {
 
 // 类型别名是否已经注册
 private boolean isAlreadyRegister(Class<?> clazz, String key) {
-  	return typeAliasMap.containsKey(key) && typeAliasMap.get(key) != null && Objects.equals(typeAliasMap.get(key), clazz);
+    return typeAliasMap.containsKey(key) && typeAliasMap.get(key) != null && Objects.equals(typeAliasMap.get(key), clazz);
 }
 ```
 
