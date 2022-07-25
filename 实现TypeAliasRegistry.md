@@ -80,11 +80,11 @@ public void registerAlias(Class<?> clazz) {
 }
 
 /**
-	* 注册类型别名
-	*
-	* @param alias 别名
-	* @param clazz 类型
-	*/
+ * 注册类型别名
+ *
+ * @param alias 别名
+ * @param clazz 类型
+ */
 public void registerAlias(String alias, Class<?> clazz) {
     if (null == alias) {
       	throw new TypeException("类型别名不能为空");
