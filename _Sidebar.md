@@ -1,4 +1,4 @@
-## 开始
+## 概述
 
 * [概述](https://github.com/jz1997/mini-mybatis/wiki/概述)
   * [简介](https://github.com/jz1997/mini-mybatis/wiki/概述#简介)
