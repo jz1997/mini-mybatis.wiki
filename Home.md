@@ -1,1 +1,1 @@
-Welcome！
+文档详见：[mini-mybatis](https://www.yuque.com/jzheng/bcc9z8)
